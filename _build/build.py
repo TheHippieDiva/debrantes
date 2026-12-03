@@ -225,6 +225,9 @@ page('video.html', 'Video · de Brantes', 'Music videos by Dawn and Nacho de Bra
 {vid('gRDKBWXkCsQ', 'Corrupted · GR1M & Clizz', 'Shot, edited and directed by Nacho')}
 {vid('ydhebm0mabA', 'Hometown Haters · GR1M', 'Shot, edited and directed by Nacho')}
 </div></div>
+<div class="group"><h3>Didi &amp; Baboo's Beat Box · songs for littles</h3><div class="grid three">
+{vid('Xuye6bLhIpg', 'Super Halloween!', "Didi & Baboo's Beat Box · 2 Dec 2026", 'A silly, not-scary sing-along for littles. Words by The Princess.', ('https://didiandbaboo.com', 'didiandbaboo.com'))}
+</div></div>
 <div class="btns"><a class="btn" href="https://www.youtube.com/@TheHippieDiva" rel="noopener">More on TheHippieDiva</a><a class="btn ghost" href="https://suno.com/@TheHippieDiva" rel="noopener">Hear the album on Suno</a></div>
 </div></section>''')
 
