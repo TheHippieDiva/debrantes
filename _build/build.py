@@ -242,7 +242,10 @@ def studio(fn, title, h1, lede, body, desc):
 
 
 studio('branding.html', 'Branding', 'Branding', 'Logos, crests, banners and the look of a brand, start to finish.',
-       gallery(imgs('branding', ['busy-gypsy-banner.jpg', 'hmpstr-logo.png', 'letters-from-jett-banner.jpg', 'letters-from-jett-crest.png', 'shawnee-detail.jpg']), 'logos', 'Brand work by de Brantes Studios'),
+       '<div class="gallery logos">' + ''.join(f'<img loading="lazy" class="full" src="assets/img/branding/{f}" alt="{E(n)} logo">' for f, n in [
+           ('thehippiediva.jpg', 'The Hippie Diva'), ('didi-and-baboo.jpg', "Didi & Baboo's Beat Box"), ('floofiebutts.jpg', 'FloofieButts'),
+           ('two-women-one-prison.jpg', 'Two Women One Prison'), ('the-dash.jpg', 'The Dash'), ('areliquidco.jpg', 'AReLiquidCo')])
+       + gallery(imgs('branding', ['busy-gypsy-banner.jpg', 'hmpstr-logo.png', 'letters-from-jett-banner.jpg', 'letters-from-jett-crest.png', 'shawnee-detail.jpg']), 'logos', 'Brand work by de Brantes Studios').replace('<div class="gallery logos">', '', 1),
        'Branding by de Brantes Studios: logos, crests and banners.')
 
 studio('websites.html', 'Websites', 'Websites', 'eCommerce stores built, stocked and marketed.', f'''
